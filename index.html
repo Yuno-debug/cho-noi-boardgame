@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chợ Nổi — Board Game Văn Hóa Thương Hồ Miền Tây</title>
+  <title>Chợ Nổi — Trang Chủ | Board Game Văn Hóa Thương Hồ Miền Tây</title>
   <meta name="description" content="Chợ Nổi là board game văn hóa – chiến lược lấy cảm hứng từ Chợ Nổi Cái Răng và đời sống thương hồ miền Tây Nam Bộ. Dành cho 2–4 người chơi." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,7 +15,7 @@
   <!-- Sticky Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Chợ Nổi — Trang chủ">
+      <a href="index.html" class="brand" aria-label="Chợ Nổi — Trang chủ">
         <img src="assets/logo.png" alt="Logo Board Game Chợ Nổi" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">CHỢ NỔI</span>
@@ -24,12 +24,12 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
-        <a href="#home" class="nav-link active" data-section="home">Trang chủ</a>
-        <a href="#about" class="nav-link" data-section="about">Giới thiệu</a>
-        <a href="#how-to-play" class="nav-link" data-section="how-to-play">Hướng dẫn chơi</a>
-        <a href="#product" class="nav-link" data-section="product">Sản phẩm</a>
-        <a href="#contact" class="nav-link" data-section="contact">Liên hệ</a>
-        <a href="#order-form" class="btn btn-gold btn-sm nav-cta">Đặt mua ngay</a>
+        <a href="index.html" class="nav-link active">Trang chủ</a>
+        <a href="gioi-thieu.html" class="nav-link">Giới thiệu</a>
+        <a href="huong-dan-choi.html" class="nav-link">Hướng dẫn chơi</a>
+        <a href="san-pham.html" class="nav-link">Sản phẩm</a>
+        <a href="lien-he.html" class="nav-link">Liên hệ</a>
+        <a href="lien-he.html#order-form" class="btn btn-gold btn-sm nav-cta">Đặt mua ngay</a>
       </nav>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
@@ -39,10 +39,8 @@
   </header>
 
   <main>
-    <!-- ============================================================
-         01. TRANG CHỦ (HOME)
-    ============================================================ -->
-    <section id="home" class="hero">
+    <!-- HERO -->
+    <section class="hero">
       <div class="hero-backdrop" aria-hidden="true">
         <img src="chonoi.jpg" alt="" class="hero-bg-img" />
         <div class="hero-overlay"></div>
@@ -68,11 +66,11 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#order-form" class="btn btn-gold btn-lg">
+            <a href="lien-he.html#order-form" class="btn btn-gold btn-lg">
               <span>Đặt mua Chợ Nổi</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <a href="#how-to-play" class="btn btn-outline-light btn-lg">
+            <a href="huong-dan-choi.html" class="btn btn-outline-light btn-lg">
               Xem luật chơi
             </a>
           </div>
@@ -111,7 +109,6 @@
         </div>
       </div>
 
-      <!-- Wave Divider -->
       <div class="wave-divider wave-to-cream" aria-hidden="true">
         <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
           <path d="M0,42 C240,92 480,0 720,46 C960,92 1200,12 1440,52 L1440,90 L0,90 Z" fill="currentColor"></path>
@@ -119,7 +116,7 @@
       </div>
     </section>
 
-    <!-- 01B. VĂN HÓA THƯƠNG HỒ, GIAO THƯƠNG & ĐỜI SỐNG SÔNG NƯỚC -->
+    <!-- VĂN HÓA THƯƠNG HỒ, GIAO THƯƠNG & ĐỜI SỐNG SÔNG NƯỚC -->
     <section class="section section-cream heritage-section">
       <div class="container">
         <div class="section-head reveal">
@@ -187,7 +184,7 @@
       </div>
     </section>
 
-    <!-- 01C. XÁC ĐỊNH VẤN ĐỀ (PROBLEM DEFINED — FROM PDF) -->
+    <!-- XÁC ĐỊNH VẤN ĐỀ -->
     <section class="section section-deep problem-section" id="problem">
       <div class="container">
         <div class="section-head section-head-light reveal">
@@ -199,7 +196,6 @@
           </p>
         </div>
 
-        <!-- Research Stats from PDF -->
         <div class="stats-grid reveal">
           <div class="stat-card">
             <div class="stat-number">50 – 60%</div>
@@ -227,7 +223,6 @@
           </div>
         </div>
 
-        <!-- Causes & Consequences Grid -->
         <div class="problem-columns">
           <div class="problem-panel reveal">
             <h3 class="panel-title">
@@ -292,766 +287,43 @@
       </div>
     </section>
 
-    <!-- ============================================================
-         02. GIỚI THIỆU TRÒ CHƠI (ABOUT THE GAME)
-    ============================================================ -->
-    <section id="about" class="section section-cream about-section">
+    <!-- ĐIỀU HƯỚNG SANG CÁC TRANG CON -->
+    <section class="section section-cream">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">02 · Giới Thiệu Trò Chơi</span>
-          <h2 class="section-title">Cốt truyện, Bối cảnh & Điểm đặc biệt</h2>
-          <p class="section-desc">
-            Một bàn cờ vuông 60 × 60 cm gói trọn cả một khúc sông Cái Răng rộn ràng buổi sớm — nơi chiến thuật kinh doanh
-            hòa quyện cùng nghệ thuật thương lượng đậm chất Nam Bộ.
-          </p>
+          <span class="section-tag">Khám Phá Website Chợ Nổi</span>
+          <h2 class="section-title">Tiếp tục hành trình thương hồ của bạn</h2>
+          <p class="section-desc">Chọn từng chuyên mục riêng biệt bên dưới để tìm hiểu cốt truyện, luật chơi, bộ sản phẩm và đặt mua.</p>
         </div>
 
-        <!-- Story & World Building Cards -->
-        <div class="story-grid reveal">
-          <div class="story-card">
-            <div class="story-num">01</div>
-            <h3>Cốt truyện (Story)</h3>
-            <p>
-              Khởi nguồn từ nhu cầu vận chuyển và trao đổi nông sản trên mạng lưới kênh rạch chằng chịt của miền Tây Nam Bộ,
-              người dân đã hình thành lối giao thương độc đáo ngay trên những con ghe. Dần dà, hàng trăm ghe hàng tụ hội
-              tại các ngã sông, khai sinh nên những Chợ Nổi trứ danh.
-            </p>
-            <p>
-              Trong trò chơi <strong>Chợ Nổi</strong>, bạn bước lên chiếc ghe gỗ của riêng mình, bắt đầu hành trình thu mua
-              bến hàng, giao thương đặc sản, thương lượng giá cả và mở rộng đội thuyền để trở thành thương lái lẫy lừng nhất khúc sông.
-            </p>
-          </div>
+        <div class="hub-grid reveal">
+          <a href="gioi-thieu.html" class="hub-card">
+            <span class="hub-num">02</span>
+            <h3>Giới thiệu trò chơi</h3>
+            <p>Cốt truyện, bối cảnh, 4 giá trị cốt lõi và khám phá bàn cờ 60 × 60 cm tương tác.</p>
+            <span class="hub-arrow">Xem trang giới thiệu →</span>
+          </a>
 
-          <div class="story-card">
-            <div class="story-num">02</div>
-            <h3>Bối cảnh & Mục tiêu</h3>
-            <p>
-              Mỗi người chơi khởi đầu tại ô <strong>Xuất Phát</strong> với <strong>1.500 đồng</strong> vốn, 1 chiếc thuyền nhỏ
-              và <strong>1 Thẻ Nhiệm Vụ Bí Mật</strong> cần hoàn thành.
-            </p>
-            <p>
-              Vòng đi của bạn là chu trình liên hoàn: <em>chọn bến đầu tư → thu phí neo đậu → bán & thương lượng hàng hóa
-              → nâng cấp thuyền từ Cấp 0 lên Cấp 3 (ghe bầu lớn) → thu gom đủ Đồng Xu Hàng Hóa theo nhiệm vụ</em> và trụ vững
-              đến cuối ván mà không bị phá sản.
-            </p>
-          </div>
+          <a href="huong-dan-choi.html" class="hub-card">
+            <span class="hub-num">03</span>
+            <h3>Hướng dẫn chơi</h3>
+            <p>Cách setup 5 bước, lượt chơi, mặc cả, nâng cấp thuyền và rút thử 20 Thẻ Cơ Hội.</p>
+            <span class="hub-arrow">Xem luật chơi →</span>
+          </a>
 
-          <div class="story-card story-card-accent">
-            <div class="story-num">03</div>
-            <h3>4 Giá trị cốt lõi</h3>
-            <ul class="value-list">
-              <li><strong>Trải nghiệm văn hóa:</strong> Nhập vai thương hồ trực tiếp thay vì tiếp nhận thông tin một chiều.</li>
-              <li><strong>Tư duy chiến lược:</strong> Quản lý vốn 1.500đ, chọn đúng nhóm hàng, tính thời điểm nâng cấp thuyền.</li>
-              <li><strong>Tương tác & Mặc cả:</strong> Tự do trả giá, đàm phán mua lại ô hàng hóa và trao đổi giữa người chơi.</li>
-              <li><strong>Gìn giữ di sản:</strong> Mỗi lá bài, đồng tiền, mặt hàng đều gợi nhắc bản sắc sông nước Cửu Long.</li>
-            </ul>
-          </div>
-        </div>
+          <a href="san-pham.html" class="hub-card">
+            <span class="hub-num">04</span>
+            <h3>Sản phẩm</h3>
+            <p>Hình ảnh chi tiết vỏ hộp, bàn cờ, tiền giấy, thẻ bài, đồng xu, thông số & giá bán.</p>
+            <span class="hub-arrow">Xem chi tiết hộp game →</span>
+          </a>
 
-        <!-- Highlights Row -->
-        <div class="highlights-strip reveal">
-          <div class="highlight-item">
-            <div class="hi-icon">🎨</div>
-            <div>
-              <h4>Minh họa 2D & Mô hình 3D</h4>
-              <p>Bàn cờ, tiền giấy, thẻ bài vẽ tay sắc nét kết hợp quân cờ ghe xuồng và thuyền nâng cấp 3D sinh động.</p>
-            </div>
-          </div>
-          <div class="highlight-item">
-            <div class="hi-icon">🤝</div>
-            <div>
-              <h4>Mặc cả tự do như chợ thật</h4>
-              <p>Giá theo cấp thuyền là giá niêm yết; người mua và chủ ghe được quyền trả giá, đổi số lượng hoặc chuyển sang trả phí neo đậu.</p>
-            </div>
-          </div>
-          <div class="highlight-item">
-            <div class="hi-icon">🎯</div>
-            <div>
-              <h4>Nhiệm vụ bí mật đầy kịch tính</h4>
-              <p>8 Thẻ Nhiệm Vụ riêng biệt (Rau củ, Trái cây, Nông sản – Hải sản & Phần ăn sáng) tạo ra những màn đấu trí bất ngờ.</p>
-            </div>
-          </div>
-          <div class="highlight-item">
-            <div class="hi-icon">⛵</div>
-            <div>
-              <h4>Nâng cấp từ Xuồng lên Ghe lớn</h4>
-              <p>Phát triển gian hàng qua 3 cấp thuyền giúp tăng giá bán niêm yết lẫn phí neo đậu, mở rộng thế lực trên sông.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Board Explorer -->
-        <div class="board-explorer reveal">
-          <div class="explorer-media">
-            <div class="board-frame">
-              <img src="assets/board.jpg" alt="Bàn cờ Board Game Chợ Nổi 60x60cm" id="boardPreviewImg" class="board-img zoomable" data-caption="Bàn cờ chính thức Chợ Nổi — Kích thước 60 × 60 cm với 24 ô hàng hóa, 4 ô Bến Bãi (Thuế), 4 ô Cơ Hội và 4 ô góc đặc biệt." />
-              <div class="board-hotspot active" data-zone="start" style="top: 8%; left: 8%;" title="Ô Xuất Phát">1</div>
-              <div class="board-hotspot" data-zone="goods" style="top: 8%; left: 32%;" title="Ô Hàng Hóa">2</div>
-              <div class="board-hotspot" data-zone="tax" style="top: 8%; left: 78%;" title="Ô Bến Bãi (Thuế)">3</div>
-              <div class="board-hotspot" data-zone="disaster" style="top: 8%; left: 92%;" title="Ô Thiên Tai">4</div>
-              <div class="board-hotspot" data-zone="chance" style="top: 38%; left: 92%;" title="Ô Cơ Hội">5</div>
-              <div class="board-hotspot" data-zone="festival" style="top: 92%; left: 92%;" title="Ô Lễ Hội">6</div>
-              <div class="board-hotspot" data-zone="trade" style="top: 92%; left: 8%;" title="Ô Thương Lái Trao Đổi">7</div>
-            </div>
-            <button type="button" class="btn-zoom-hint" data-open-lightbox="assets/board.jpg" data-caption="Bàn cờ chính thức Chợ Nổi (60 × 60 cm)">
-              🔍 Nhấn để phóng to bàn cờ 60 × 60 cm
-            </button>
-          </div>
-
-          <div class="explorer-info">
-            <span class="pill-teal">Khám phá bàn cờ tương tác</span>
-            <h3>36 Ô trên khúc sông Chợ Nổi</h3>
-            <p class="explorer-sub">Chọn một điểm đánh số trên bàn cờ hoặc danh sách bên dưới để xem vai trò từng khu vực:</p>
-
-            <div class="zone-buttons" role="tablist">
-              <button type="button" class="zone-btn active" data-zone="start">1. Xuất Phát</button>
-              <button type="button" class="zone-btn" data-zone="goods">2. 24 Ô Hàng Hóa</button>
-              <button type="button" class="zone-btn" data-zone="tax">3. Bến Bãi (Thuế)</button>
-              <button type="button" class="zone-btn" data-zone="disaster">4. Thiên Tai</button>
-              <button type="button" class="zone-btn" data-zone="chance">5. Cơ Hội</button>
-              <button type="button" class="zone-btn" data-zone="festival">6. Lễ Hội</button>
-              <button type="button" class="zone-btn" data-zone="trade">7. Thương Lái Trao Đổi</button>
-            </div>
-
-            <div class="zone-detail-box" id="zoneDetailBox">
-              <!-- Populated by script.js -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         03. HƯỚNG DẪN CHƠI (HOW TO PLAY — FROM WORD DOC & PRINTED RULES)
-    ============================================================ -->
-    <section id="how-to-play" class="section section-parchment rules-section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">03 · Hướng Dẫn Chơi (Luật Chơi Chính Thức)</span>
-          <h2 class="section-title">Nắm trọn luật chơi trong 5 phút</h2>
-          <p class="section-desc">
-            Dễ tiếp cận cho người mới nhưng giàu chiều sâu chiến thuật khi thương lượng và nâng cấp đội thuyền.
-            Toàn bộ quy trình được trình bày trực quan theo Sách Hướng Dẫn Luật Chơi chính thức.
-          </p>
-        </div>
-
-        <!-- Tabs Navigation -->
-        <div class="rules-tabs reveal" role="tablist" aria-label="Các phần luật chơi">
-          <button type="button" class="rule-tab active" data-tab="setup" role="tab" aria-selected="true">
-            <span class="tab-idx">01</span> Chuẩn bị (Setup)
-          </button>
-          <button type="button" class="rule-tab" data-tab="turns" role="tab" aria-selected="false">
-            <span class="tab-idx">02</span> Lượt chơi & Các ô
-          </button>
-          <button type="button" class="rule-tab" data-tab="trading" role="tab" aria-selected="false">
-            <span class="tab-idx">03</span> Giao dịch & Nâng cấp
-          </button>
-          <button type="button" class="rule-tab" data-tab="winning" role="tab" aria-selected="false">
-            <span class="tab-idx">04</span> Chuyển nhượng & Thắng
-          </button>
-        </div>
-
-        <!-- Tab Panels -->
-        <div class="rules-content reveal">
-          <!-- TAB 1: SETUP -->
-          <div class="rule-panel active" id="tab-setup">
-            <div class="setup-steps">
-              <div class="step-card">
-                <div class="step-badge">Bước 1</div>
-                <h4>Chuẩn bị bàn cờ & Ngân hàng</h4>
-                <p>Đặt bàn cờ ở vị trí trung tâm. Sắp xếp Tiền (50đ, 100đ, 200đ, 500đ), chồng Thẻ Bảng Giá, chồng Thẻ Cơ Hội đã xáo kỹ, Đồng Xu Hàng Hóa và các mô hình thuyền nhỏ/lớn tại khu vực Ngân Hàng.</p>
-              </div>
-              <div class="step-card">
-                <div class="step-badge">Bước 2</div>
-                <h4>Chọn người giữ Ngân Hàng</h4>
-                <p>Chọn 1 người đảm nhận vai trò Ngân Hàng (vẫn được tham gia chơi bình thường). Nhiệm vụ: quản lý tiền, ô chưa có chủ, cấp thuyền nâng cấp, nguồn đồng xu hàng hóa và tài sản khi người chơi phá sản. Tiền cá nhân tách riêng với quỹ Ngân Hàng.</p>
-              </div>
-              <div class="step-card">
-                <div class="step-badge">Bước 3</div>
-                <h4>Phát tiền khởi đầu & Chọn thuyền</h4>
-                <p>Mỗi người chơi nhận <strong>1.500 đồng</strong> vốn khởi đầu từ Ngân Hàng và chọn <strong>1 mô hình thuyền di chuyển</strong> đặt tại ô <strong>Xuất Phát</strong>. Thuyền là quân cờ di chuyển (không giới hạn sức chứa).</p>
-              </div>
-              <div class="step-card">
-                <div class="step-badge">Bước 4</div>
-                <h4>Rút Thẻ Nhiệm Vụ Bí Mật</h4>
-                <p>Xáo trộn <strong>8 Thẻ Nhiệm Vụ</strong> và đặt úp. Mỗi người rút ngẫu nhiên 1 thẻ, đọc kỹ yêu cầu khối lượng/số phần cần mua và <strong>giữ kín</strong> trước đối thủ (không được đổi hoặc rút lại). Các thẻ dư bỏ khỏi ván.</p>
-              </div>
-              <div class="step-card step-card-wide">
-                <div class="step-badge">Bước 5</div>
-                <h4>Xác định thứ tự đi đầu</h4>
-                <p>Mỗi người gieo 2 xúc xắc; ai có tổng điểm cao nhất sẽ đi trước. Các lượt chơi tiếp theo diễn ra lần lượt theo <strong>chiều kim đồng hồ</strong>.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 2: TURNS & SPACES -->
-          <div class="rule-panel" id="tab-turns">
-            <div class="turns-layout">
-              <div class="turn-flow">
-                <h4>Trình tự một lượt chơi chuẩn</h4>
-                <ol class="flow-list">
-                  <li><strong>Gieo 2 xúc xắc & Di chuyển:</strong> Di chuyển thuyền theo chiều kim đồng hồ đúng tổng điểm xúc xắc.</li>
-                  <li><strong>Giải quyết ô dừng:</strong> Mua ô hàng hóa chưa có chủ, trả phí neo đậu, thương lượng mua hàng, rút Thẻ Cơ Hội hoặc thực hiện hiệu ứng của ô đặc biệt.</li>
-                  <li><strong>Cập nhật & Chuyển lượt:</strong> Cập nhật tiền, Thẻ Bảng Giá sở hữu và Đồng Xu Hàng Hóa, sau đó chuyển lượt cho người kế tiếp.</li>
-                </ol>
-
-                <div class="dice-rules">
-                  <div class="dice-box">
-                    <strong>🎲 Luật Gieo Đôi:</strong> Hoàn thành hành động tại ô dừng rồi được quyền <strong>gieo thêm lượt</strong>.
-                  </div>
-                  <div class="dice-box dice-box-warn">
-                    <strong>⚡ Gieo Đôi 3 Lần Liên Tiếp:</strong> Thuyền lập tức đi thẳng đến ô <strong>Thiên Tai</strong> và kết thúc lượt!
-                  </div>
-                  <div class="dice-box dice-box-gold">
-                    <strong>🚩 Qua hoặc dừng tại Xuất Phát:</strong> Nhận ngay <strong>500 đồng</strong> từ Ngân Hàng.
-                  </div>
-                </div>
-              </div>
-
-              <div class="spaces-grid">
-                <div class="space-mini">
-                  <h5>⚓ Bến Bãi (Ô Thuế)</h5>
-                  <p>Không được mua hay sở hữu. Khi dừng tại đây phải nộp thuế cho Ngân Hàng theo số ghe nâng cấp đang có: <strong>Ghe nhỏ 50đ/ghe · Ghe lớn 100đ/ghe</strong>.</p>
-                </div>
-                <div class="space-mini">
-                  <h5>❓ Ô Cơ Hội</h5>
-                  <p>Rút 1 thẻ trên cùng của bộ Thẻ Cơ Hội, thực hiện ngay nội dung trên thẻ rồi đặt xuống đáy chồng bài (trừ thẻ được giữ lại).</p>
-                </div>
-                <div class="space-mini">
-                  <h5>🤝 Thương Lái Trao Đổi</h5>
-                  <p>Được tự do trao đổi hàng hóa, tài sản và tiền với người chơi khác, sau đó cập nhật lại Đồng Xu Hàng Hóa tương ứng.</p>
-                </div>
-                <div class="space-mini">
-                  <h5>🎉 Ô Lễ Hội</h5>
-                  <p>Ô nghỉ an toàn. Được chọn chỉ định <strong>1 ô đang sở hữu để thu x2</strong> trong suốt vòng đi trước khi quay lại ô Xuất Phát.</p>
-                </div>
-                <div class="space-mini space-mini-wide">
-                  <h5>⛈️ Ô Thiên Tai</h5>
-                  <p>Chỉ bị giữ lại khi có Thẻ Cơ Hội yêu cầu hoặc gieo đôi 3 lần liên tiếp (đi ngang qua chỉ là ghé thăm). <strong>Cách thoát:</strong> Trả phí giải cứu <strong>200 đồng</strong> hoặc gieo đôi trong tối đa 2 lượt thử (lần thứ 3 không ra đôi thì phải trả 200đ và đi theo kết quả gieo cuối). Trong lúc ở ô Thiên Tai vẫn được thu phí và giao dịch bình thường.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 3: TRADING & UPGRADES -->
-          <div class="rule-panel" id="tab-trading">
-            <div class="trading-grid">
-              <div class="trading-box">
-                <h4>1. Mua Ô Hàng Hóa & Nâng Cấp Thuyền</h4>
-                <p>Khi dừng ở ô hàng hóa chưa có chủ, bạn được mua ô theo giá niêm yết trên bàn cờ, nhận <strong>Thẻ Bảng Giá</strong> (quyền sở hữu ở Cấp 0).</p>
-                <p>Mỗi lần quay lại ô của mình chỉ được nâng tối đa <strong>1 cấp</strong> theo bảng giá của ô đó. Cấp thuyền tăng sẽ nâng cả <strong>Giá Bán Hàng</strong> lẫn <strong>Phí Neo Đậu</strong>!</p>
-
-                <table class="upgrade-table">
-                  <thead>
-                    <tr>
-                      <th>Cấp bậc</th>
-                      <th>Mô hình đặt trên ô</th>
-                      <th>Điều kiện & Hiệu lực</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Cấp 0</strong></td>
-                      <td>Chưa có thuyền nâng cấp</td>
-                      <td>Mức giá bán & phí neo đậu cơ bản</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Cấp 1</strong></td>
-                      <td>1 Thuyền nâng cấp nhỏ</td>
-                      <td>Tăng giá bán 50kg / phần & phí neo đậu</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Cấp 2</strong></td>
-                      <td>2 Thuyền nâng cấp nhỏ</td>
-                      <td>Phải đi qua lại ô Xuất Phát để mở khóa Cấp 3</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Cấp 3</strong></td>
-                      <td>1 Thuyền nâng cấp lớn (Ghe bầu)</td>
-                      <td>Mức giá bán & phí neo đậu tối đa</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="trading-box">
-                <h4>2. Khi dừng tại Ô Hàng Hóa đã có chủ</h4>
-                <p>Người chơi được chọn <strong>1 trong các phương án sau</strong> (không phải trả cùng lúc cả phí neo đậu và tiền mua hàng):</p>
-
-                <div class="option-card">
-                  <span class="opt-num">A</span>
-                  <div>
-                    <h5>Trả Phí Neo Đậu</h5>
-                    <p>Thanh toán đúng mức Phí Neo Đậu theo cấp thuyền trên Thẻ Bảng Giá của chủ ô.</p>
-                  </div>
-                </div>
-
-                <div class="option-card option-card-highlight">
-                  <span class="opt-num">B</span>
-                  <div>
-                    <h5>Mua Hàng Hóa & Thương Lượng Tự Do</h5>
-                    <p>Mua mặt hàng của chủ gian hàng với bước nhảy <strong>50 kg</strong> (hoặc theo Phần với nhóm đồ ăn sáng). Giá niêm yết theo cấp thuyền chỉ là giá mở đầu — hai bên được <strong>tự do trả giá, đổi số lượng, phản giá</strong>! Khi chốt đơn: người mua trả tiền và nhận Đồng Xu Hàng Hóa đúng loại, đúng khối lượng. Nếu không thỏa thuận được, quay lại trả Phí Neo Đậu.</p>
-                  </div>
-                </div>
-
-                <div class="option-card">
-                  <span class="opt-num">C</span>
-                  <div>
-                    <h5>Mua Lại Ô Hàng Hóa của đối thủ</h5>
-                    <p>Đề nghị mua lại toàn bộ gian hàng (giữ nguyên cấp nâng cấp hiện tại) theo công thức chuyển nhượng và thương lượng trực tiếp với chủ sở hữu.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 4: BUYOUT, BANKRUPTCY & WINNING -->
-          <div class="rule-panel" id="tab-winning">
-            <div class="winning-grid">
-              <div class="win-card">
-                <h4>💰 Mua lại ô từ người chơi khác</h4>
-                <p>Chủ sở hữu có quyền đồng ý, từ chối hoặc thương lượng giá chuyển nhượng (ô sau khi mua giữ nguyên cấp bậc):</p>
-                <ul class="formula-list">
-                  <li><strong>Cấp 0:</strong> Tiền mua ô hàng hóa</li>
-                  <li><strong>Cấp 1:</strong> Tổng vốn đầu tư + <code>100 đồng</code></li>
-                  <li><strong>Cấp 2:</strong> Tổng vốn đầu tư + <code>200 đồng</code></li>
-                  <li><strong>Cấp 3:</strong> Tổng vốn đầu tư + <code>300 đồng</code></li>
-                </ul>
-                <p class="small-note">* Tổng vốn đầu tư = Tiền mua ô + Tiền nâng cấp thuyền.</p>
-              </div>
-
-              <div class="win-card">
-                <h4>🏦 Bán ô cho Ngân Hàng & Phá sản</h4>
-                <p>Khi cần huy động vốn, bạn có thể bán lại ô sở hữu cho Ngân Hàng theo giá trị tổng vốn đầu tư (Cấp 0–3). Sau khi bán, ô trở lại trạng thái <strong>chưa có chủ</strong> và xóa toàn bộ cấp nâng cấp.</p>
-                <p><strong>Phá sản:</strong> Nếu đã bán hết tài sản mà vẫn không đủ tiền thanh toán nghĩa vụ, người chơi phá sản và rời khỏi ván.</p>
-              </div>
-
-              <div class="win-card win-card-gold">
-                <h4>🏆 Điều kiện chiến thắng</h4>
-                <p>Thương lái xuất sắc nhất giành chiến thắng khi đạt điều kiện:</p>
-                <ul class="win-checklist">
-                  <li><strong>Hoàn thành sớm nhất toàn bộ Thẻ Nhiệm Vụ Bí Mật</strong> (đủ khối lượng kg & số phần của 4 nhóm hàng yêu cầu).</li>
-                  <li><strong>Hoặc là người chơi cuối cùng chưa phá sản</strong> trên sông.</li>
-                </ul>
-                <div class="win-warning">
-                  <strong>Lưu ý quan trọng:</strong> Nếu đã gom đủ hàng theo nhiệm vụ nhưng bị phá sản ngay trong lượt đó thì không được công nhận chiến thắng!
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Mini Demo + Printed Rulebook Spread -->
-        <div class="interactive-rules-row reveal">
-          <!-- Chance Card Drawer -->
-          <div class="chance-simulator">
-            <div class="sim-text">
-              <span class="pill-gold">Trải nghiệm tương tác</span>
-              <h3>Rút thử 1 Thẻ Cơ Hội</h3>
-              <p>Trên dòng sông Cửu Long luôn có những bất ngờ thú vị — từ “Lấy mỗi người chơi khác 50 đồng” đến “Trả 100 đồng xử lí hàng bị ướt”. Nhấn để lật một lá bài thật trong bộ 20 thiết kế Thẻ Cơ Hội!</p>
-              <button type="button" class="btn btn-teal" id="drawChanceBtn">
-                🎴 Rút thẻ ngẫu nhiên
-              </button>
-              <span class="sim-counter" id="chanceCounter">Đang hiển thị mặt sau · 20 tình huống</span>
-            </div>
-
-            <div class="sim-card-stage">
-              <div class="flip-card" id="chanceFlipCard" tabindex="0" role="button" aria-label="Nhấn để lật Thẻ Cơ Hội">
-                <div class="flip-card-inner">
-                  <div class="flip-card-front">
-                    <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-21.png" alt="Mặt sau Thẻ Cơ Hội Chợ Nổi" />
-                  </div>
-                  <div class="flip-card-back">
-                    <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-01.png" alt="Mặt trước Thẻ Cơ Hội Chợ Nổi" id="chanceFrontImg" />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Official Printed Rulebook Viewer -->
-          <div class="printed-rules-card">
-            <span class="pill-teal">Tài liệu in màu đi kèm hộp</span>
-            <h3>Sách Luật Chơi Chợ Nổi</h3>
-            <p>Xem trực tiếp hai mặt tờ hướng dẫn gập 3 in màu chính thức trong hộp game (nhấn vào ảnh để phóng to rõ nét):</p>
-            <div class="printed-thumbs">
-              <button type="button" class="thumb-btn" data-open-lightbox="Luật Chơi/Luật Chơi-67.png" data-caption="Sách Luật Chơi Chợ Nổi — Mặt 1 (Giới thiệu & Thành phần trò chơi)">
-                <img src="Luật Chơi/Luật Chơi-67.png" alt="Luật chơi Chợ Nổi mặt 1" loading="lazy" />
-                <span>Mặt 1 · Giới thiệu & Thành phần</span>
-              </button>
-              <button type="button" class="thumb-btn" data-open-lightbox="Luật Chơi/Luật Chơi-68.png" data-caption="Sách Luật Chơi Chợ Nổi — Mặt 2 (Chuẩn bị, Cách chơi & Cơ chế giao dịch)">
-                <img src="Luật Chơi/Luật Chơi-68.png" alt="Luật chơi Chợ Nổi mặt 2" loading="lazy" />
-                <span>Mặt 2 · Chuẩn bị & Giao dịch</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         04. SẢN PHẨM (PRODUCT)
-    ============================================================ -->
-    <section id="product" class="section section-cream product-section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">04 · Sản Phẩm</span>
-          <h2 class="section-title">Bên trong hộp Board Game Chợ Nổi</h2>
-          <p class="section-desc">
-            Mỗi chi tiết từ vỏ hộp, bàn cờ 60 × 60 cm, tờ tiền Ngân hàng Chợ Nổi đến từng đồng xu hàng hóa đều được
-            thiết kế đồng bộ, sắc nét và mang đậm hơi thở miền Tây Nam Bộ.
-          </p>
-        </div>
-
-        <!-- Product Gallery Showcase -->
-        <div class="product-showcase reveal">
-          <div class="gallery-stage">
-            <div class="gallery-main-wrap">
-              <img src="assets/box-cover.jpg" alt="Hình ảnh chi tiết sản phẩm Chợ Nổi" id="galleryMainImg" class="gallery-main-img zoomable" data-caption="Hộp Board Game Chợ Nổi — Thiết kế vỏ hộp cứng minh họa toàn cảnh ghe trái cây & đồ ăn sáng trên sông." />
-              <div class="gallery-caption-bar" id="galleryCaption">
-                Hộp Board Game Chợ Nổi — Minh họa toàn cảnh ghe hàng đặc sản miền Tây
-              </div>
-            </div>
-
-            <div class="gallery-tabs" id="galleryThumbs">
-              <button type="button" class="g-thumb active" data-src="assets/box-cover.jpg" data-caption="Hộp Board Game Chợ Nổi — Minh họa toàn cảnh ghe hàng đặc sản miền Tây">
-                <img src="assets/box-cover.jpg" alt="Vỏ hộp Chợ Nổi" />
-                <span>Hộp Game</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="assets/board.jpg" data-caption="Bàn Cờ Chợ Nổi khổ lớn 60 × 60 cm với 36 ô giao thương sông nước">
-                <img src="assets/board.jpg" alt="Bàn cờ 60x60 cm" />
-                <span>Bàn Cờ</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="Tiền/Tiền-27.png" data-caption="Tiền Ngân Hàng Chợ Nổi — 4 mệnh giá 50đ, 100đ, 200đ và 500đ minh họa ghe trái cây & hoa sen">
-                <img src="Tiền/Tiền-27.png" alt="Tiền 500 đồng Chợ Nổi" />
-                <span>Tiền 4 Mệnh Giá</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="Thẻ Bảng Giá/Thẻ Bảng Giá-49.png" data-caption="24 Thẻ Bảng Giá & Quyền Sở Hữu chia theo 4 nhóm màu: Rau củ, Trái cây, Nông sản – Thịt cá, Đồ ăn sáng">
-                <img src="Thẻ Bảng Giá/Thẻ Bảng Giá-49.png" alt="Thẻ Bảng Giá Xoài" />
-                <span>Thẻ Bảng Giá</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="Thẻ Cơ Hội/Thẻ Cơ Hội-03.png" data-caption="40 Thẻ Cơ Hội (20 tình huống sông nước minh họa sinh động)">
-                <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-03.png" alt="Thẻ Cơ Hội" />
-                <span>Thẻ Cơ Hội</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="Thẻ Nhiệm Vụ/Thẻ Nhiệm Vụ-22.png" data-caption="8 Thẻ Nhiệm Vụ Bí Mật quy định mục tiêu thu mua 4 nhóm hàng hóa">
-                <img src="Thẻ Nhiệm Vụ/Thẻ Nhiệm Vụ-22.png" alt="Thẻ Nhiệm Vụ Bí Mật" />
-                <span>Thẻ Nhiệm Vụ</span>
-              </button>
-              <button type="button" class="g-thumb" data-src="assets/box-dieline.jpg" data-caption="Bản thiết kế trải phẳng vỏ hộp cứng Chợ Nổi (In ấn chuẩn kỹ thuật)">
-                <img src="assets/box-dieline.jpg" alt="Thiết kế bao bì hộp" />
-                <span>Bao Bì Hộp</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Right Column: Specs + Pricing -->
-          <div class="product-buy-col">
-            <div class="price-box">
-              <div class="price-badge">Phiên Bản Chính Thức · Pre-Order</div>
-              <h3 class="product-name">Board Game CHỢ NỔI</h3>
-              <p class="product-tagline">Phiên bản tiêu chuẩn đầy đủ bàn cờ 60×60 cm & mô hình thuyền 3D</p>
-
-              <div class="price-row">
-                <span class="price-current">490.000₫</span>
-                <span class="price-note">Giá bán lẻ dự kiến / bộ</span>
-              </div>
-
-              <div class="specs-list">
-                <div class="spec-row"><span>Số người chơi</span><strong>2 – 4 người</strong></div>
-                <div class="spec-row"><span>Thời lượng mỗi ván</span><strong>45 – 60 phút</strong></div>
-                <div class="spec-row"><span>Độ tuổi khuyên dùng</span><strong>12+ tuổi</strong></div>
-                <div class="spec-row"><span>Kích thước bàn cờ</span><strong>60 × 60 cm (gấp 4)</strong></div>
-                <div class="spec-row"><span>Thể loại</span><strong>Văn hóa · Chiến lược · Thương lượng</strong></div>
-                <div class="spec-row"><span>Kỹ thuật sản xuất</span><strong>Minh họa 2D & Mô hình 3D</strong></div>
-              </div>
-
-              <div class="edition-picker">
-                <label class="edition-opt">
-                  <input type="radio" name="quickEdition" value="standard" checked />
-                  <div>
-                    <strong>1 Hộp Tiêu Chuẩn</strong>
-                    <span>Đầy đủ toàn bộ thành phần trong hộp</span>
-                  </div>
-                  <span class="ed-price">490.000₫</span>
-                </label>
-                <label class="edition-opt">
-                  <input type="radio" name="quickEdition" value="combo" />
-                  <div>
-                    <strong>Combo 2 Hộp Quà Tặng</strong>
-                    <span>Tiết kiệm 90.000₫ — Tặng bạn bè, gia đình</span>
-                  </div>
-                  <span class="ed-price">890.000₫</span>
-                </label>
-              </div>
-
-              <button type="button" class="btn btn-gold btn-lg btn-block" id="quickBuyBtn">
-                Đặt mua ngay — Điền thông tin giao hàng
-              </button>
-              <p class="buy-guarantee">🚚 Giao hàng toàn quốc · Hỗ trợ kiểm tra hàng khi nhận · Tư vấn trực tiếp qua Zalo/WhatsApp</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Detailed Component Strips -->
-        <div class="components-showcase reveal">
-          <h3 class="sub-heading">Trọn bộ thành phần bên trong hộp game</h3>
-
-          <div class="components-grid">
-            <div class="comp-card">
-              <div class="comp-img-row">
-                <img src="assets/board.jpg" alt="Bàn cờ 60x60cm" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">× 01</span>
-                <h4>Bàn Cờ Chợ Nổi 60 × 60 cm</h4>
-                <p>Bàn cờ bìa cứng gấp 4 khổ lớn, minh họa ghe trái cây, ghe đồ ăn sáng và 36 ô chơi chi tiết.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row comp-bills">
-                <img src="Tiền/Tiền-24.png" alt="Tiền 50 đồng" loading="lazy" />
-                <img src="Tiền/Tiền-25.png" alt="Tiền 100 đồng" loading="lazy" />
-                <img src="Tiền/Tiền-26.png" alt="Tiền 200 đồng" loading="lazy" />
-                <img src="Tiền/Tiền-27.png" alt="Tiền 500 đồng" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">4 Mệnh Giá</span>
-                <h4>Bộ Tiền Ngân Hàng Chợ Nổi</h4>
-                <p>4 mệnh giá <strong>50đ, 100đ, 200đ, 500đ</strong> với họa tiết ghe hàng, sóng nước và hoa sen riêng biệt.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row comp-cards">
-                <img src="Thẻ Bảng Giá/Thẻ Bảng Giá-42.png" alt="Thẻ Rau Cải" loading="lazy" />
-                <img src="Thẻ Bảng Giá/Thẻ Bảng Giá-49.png" alt="Thẻ Xoài" loading="lazy" />
-                <img src="Thẻ Bảng Giá/Thẻ Bảng Giá-59.png" alt="Thẻ Phở" loading="lazy" />
-                <img src="Thẻ Bảng Giá/Thẻ Bảng Giá-65.png" alt="Thẻ Tôm" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">× 24 Thẻ</span>
-                <h4>Thẻ Bảng Giá & Sở Hữu</h4>
-                <p>Ghi rõ Giá Nâng Cấp (Cấp 1–3), Giá Bán 50kg / 1 Phần và Phí Neo Đậu cho cả 24 mặt hàng.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row comp-cards">
-                <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-01.png" alt="Thẻ Cơ Hội 1" loading="lazy" />
-                <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-08.png" alt="Thẻ Cơ Hội 8" loading="lazy" />
-                <img src="Thẻ Cơ Hội/Thẻ Cơ Hội-10.png" alt="Thẻ Cơ Hội 10" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">× 40 Thẻ</span>
-                <h4>Bộ Thẻ Cơ Hội</h4>
-                <p>Gồm 20 tình huống sông nước độc đáo mang lại lợi ích bất ngờ hoặc thử thách lật ngược thế cờ.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row comp-cards">
-                <img src="Thẻ Nhiệm Vụ/Thẻ Nhiệm Vụ-22.png" alt="Thẻ Nhiệm Vụ" loading="lazy" />
-                <img src="Thẻ Nhiệm Vụ/Thẻ Nhiệm Vụ-30.png" alt="Mặt sau Thẻ Nhiệm Vụ" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">× 08 Thẻ</span>
-                <h4>Thẻ Nhiệm Vụ Bí Mật</h4>
-                <p>8 thẻ nhiệm vụ ngẫu nhiên quy định lượng hàng cần gom ở 4 nhóm màu để đạt điều kiện chiến thắng.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row comp-coins">
-                <img src="Đồng Xu Hàng Hóa/Đồng Xu Hàng Hóa-01.png" alt="Xu Rau củ 50kg" loading="lazy" />
-                <img src="Đồng Xu Hàng Hóa/Đồng Xu Hàng Hóa-07.png" alt="Xu Trái cây 50kg" loading="lazy" />
-                <img src="Đồng Xu Hàng Hóa/Đồng Xu Hàng Hóa-13.png" alt="Xu Nông sản 50kg" loading="lazy" />
-                <img src="Đồng Xu Hàng Hóa/Đồng Xu Hàng Hóa-19.png" alt="Xu Thịt cá 50kg" loading="lazy" />
-                <img src="Đồng Xu Hàng Hóa/Đồng Xu Hàng Hóa-23.png" alt="Mặt sau xu Chợ Nổi" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">4 Nhóm Màu</span>
-                <h4>Đồng Xu Hàng Hóa</h4>
-                <p>Biểu thị loại hàng & khối lượng <strong>50 kg, 100 kg, 200 kg</strong> (và Phần ăn sáng) khi mua bán, trao đổi.</p>
-              </div>
-            </div>
-
-            <div class="comp-card">
-              <div class="comp-img-row">
-                <img src="Luật Chơi/Luật Chơi-67.png" alt="Mô hình thuyền và luật chơi" loading="lazy" />
-              </div>
-              <div class="comp-body">
-                <span class="comp-qty">Mô hình 3D + Luật</span>
-                <h4>Thuyền 3D, Xúc Xắc & Sách Luật</h4>
-                <p>04 thuyền di chuyển 4 màu, bộ thuyền nâng cấp nhỏ & lớn, 02 xúc xắc và 01 Sách Luật Chơi in màu.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         05. LIÊN HỆ / MUA GAME (CONTACT & ORDER)
-    ============================================================ -->
-    <section id="contact" class="section section-deep contact-section">
-      <div class="container">
-        <div class="section-head section-head-light reveal">
-          <span class="section-tag tag-gold">05 · Liên Hệ & Đặt Mua Game</span>
-          <h2 class="section-title">Sẵn sàng rước Chợ Nổi về bàn chơi của bạn?</h2>
-          <p class="section-desc">
-            Đặt hàng trực tuyến nhanh chóng hoặc liên hệ trực tiếp với tác giả để được tư vấn mua lẻ, mua sỉ,
-            hợp tác trưng bày và sự kiện trải nghiệm văn hóa.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Left: Contact info, social, store channels -->
-          <div class="contact-info-col reveal">
-            <div class="contact-card">
-              <div class="author-header">
-                <div class="author-avatar">HN</div>
-                <div>
-                  <span class="author-role">Đại diện dự án & Tư vấn đặt hàng</span>
-                  <h3>Nguyễn Hải Nam</h3>
-                </div>
-              </div>
-
-              <div class="contact-channels">
-                <div class="channel-row">
-                  <div class="ch-icon">📞</div>
-                  <div class="ch-body">
-                    <span class="ch-label">Điện thoại / Zalo / WhatsApp</span>
-                    <a href="tel:0931613788" class="ch-value">0931 613 788</a>
-                  </div>
-                  <button type="button" class="copy-btn" data-copy="0931613788" title="Sao chép số điện thoại">Sao chép</button>
-                </div>
-
-                <div class="channel-row">
-                  <div class="ch-icon">✉️</div>
-                  <div class="ch-body">
-                    <span class="ch-label">Email liên hệ</span>
-                    <a href="mailto:nguyenhainam17052004@gmail.com" class="ch-value ch-email">nguyenhainam17052004@gmail.com</a>
-                  </div>
-                  <button type="button" class="copy-btn" data-copy="nguyenhainam17052004@gmail.com" title="Sao chép email">Sao chép</button>
-                </div>
-              </div>
-
-              <div class="quick-social-btns">
-                <a href="https://zalo.me/0931613788" target="_blank" rel="noopener noreferrer" class="social-pill social-zalo">
-                  <strong>Zalo</strong> · Nhắn ngay 0931613788
-                </a>
-                <a href="https://wa.me/84931613788?text=Ch%C3%A0o%20H%E1%BA%A3i%20Nam%2C%20m%C3%ACnh%20mu%E1%BB%91n%20%C4%91%E1%BA%B7t%20mua%20Board%20Game%20Ch%E1%BB%A3%20N%E1%BB%95i!" target="_blank" rel="noopener noreferrer" class="social-pill social-wa">
-                  <strong>WhatsApp</strong> · Chat trực tiếp
-                </a>
-                <a href="mailto:nguyenhainam17052004@gmail.com?subject=%C4%90%E1%BA%B7t%20mua%20Board%20Game%20Ch%E1%BB%A3%20N%E1%BB%95i" class="social-pill social-mail">
-                  <strong>Email</strong> · Gửi thư đặt hàng
-                </a>
-              </div>
-            </div>
-
-            <div class="store-card">
-              <h4>Kênh phân phối & Điểm trải nghiệm</h4>
-              <ul class="store-list">
-                <li>
-                  <strong>Cửa hàng trực tuyến:</strong> Đặt hàng trực tiếp qua Website, Zalo & WhatsApp — giao hàng toàn quốc 2–4 ngày.
-                </li>
-                <li>
-                  <strong>Trưng bày & Chơi thử:</strong> Khu vực Showcase Đồ án tốt nghiệp Thiết kế Mỹ thuật Số (Digital Art & Design) — Đại học FPT.
-                </li>
-                <li>
-                  <strong>Hệ thống dự kiến phân phối:</strong> Các cửa hàng board game chuyên biệt & điểm quà tặng văn hóa tại TP. Hồ Chí Minh, Cần Thơ, Hà Nội và Đà Nẵng.
-                </li>
-              </ul>
-
-              <div class="project-credits">
-                <strong>Dự án Đồ án tốt nghiệp · Lớp GFA26GD68 — FPT University</strong>
-                <span>Thực hiện: Nguyễn Hải Nam (SE180295) & Nguyễn Đức Hoàng Anh (SE180334)</span>
-                <span>Giảng viên hướng dẫn: Thầy Huỳnh Phạm Ngọc Lâm</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Order Form -->
-          <div class="order-form-col reveal" id="order-form">
-            <form class="order-form" id="orderForm" novalidate>
-              <div class="form-head">
-                <h3>Form Đặt Hàng Chợ Nổi</h3>
-                <p>Điền thông tin bên dưới để giữ suất đặt mua. Hệ thống sẽ tạo mã đơn và kết nối nhanh qua Zalo / WhatsApp / Email.</p>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="orderEdition">Chọn phiên bản *</label>
-                  <select id="orderEdition" name="edition" required>
-                    <option value="standard" data-price="490000">1 Hộp Tiêu Chuẩn — 490.000₫</option>
-                    <option value="combo" data-price="890000">Combo 2 Hộp Quà Tặng — 890.000₫</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="orderQty">Số lượng *</label>
-                  <div class="qty-stepper">
-                    <button type="button" id="qtyMinus" aria-label="Giảm số lượng">−</button>
-                    <input type="number" id="orderQty" name="qty" value="1" min="1" max="50" required />
-                    <button type="button" id="qtyPlus" aria-label="Tăng số lượng">+</button>
-                  </div>
-                </div>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="customerName">Họ và tên *</label>
-                  <input type="text" id="customerName" name="name" placeholder="Ví dụ: Trần Minh Quân" required />
-                </div>
-
-                <div class="form-group">
-                  <label for="customerPhone">Số điện thoại / Zalo *</label>
-                  <input type="tel" id="customerPhone" name="phone" placeholder="Ví dụ: 09xx xxx xxx" required />
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="customerEmail">Email nhận xác nhận</label>
-                <input type="email" id="customerEmail" name="email" placeholder="tenban@email.com" />
-              </div>
-
-              <div class="form-group">
-                <label for="customerAddress">Địa chỉ giao hàng *</label>
-                <input type="text" id="customerAddress" name="address" placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố" required />
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="paymentMethod">Phương thức thanh toán</label>
-                  <select id="paymentMethod" name="payment">
-                    <option value="COD (Thanh toán khi nhận hàng)">Thanh toán khi nhận hàng (COD)</option>
-                    <option value="Chuyển khoản ngân hàng">Chuyển khoản ngân hàng</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="customerNote">Ghi chú đơn hàng</label>
-                  <input type="text" id="customerNote" name="note" placeholder="Giờ nhận hàng, gói quà..." />
-                </div>
-              </div>
-
-              <div class="order-summary-bar">
-                <div>
-                  <span class="sum-label">Tổng thanh toán dự kiến</span>
-                  <span class="sum-sub" id="summaryDetail">1 × Hộp Tiêu Chuẩn</span>
-                </div>
-                <strong class="sum-total" id="orderTotal">490.000₫</strong>
-              </div>
-
-              <div class="form-error" id="formError" role="alert" hidden></div>
-
-              <button type="submit" class="btn btn-gold btn-lg btn-block">
-                Xác nhận đặt hàng
-              </button>
-            </form>
-          </div>
+          <a href="lien-he.html" class="hub-card hub-card-highlight">
+            <span class="hub-num">05</span>
+            <h3>Liên hệ / Mua game</h3>
+            <p>Form đặt hàng trực tuyến, thông tin Zalo / WhatsApp / Email tác giả Nguyễn Hải Nam.</p>
+            <span class="hub-arrow">Đặt mua ngay →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1069,11 +341,11 @@
       </div>
 
       <div class="footer-links">
-        <a href="#home">Trang chủ</a>
-        <a href="#about">Giới thiệu</a>
-        <a href="#how-to-play">Hướng dẫn chơi</a>
-        <a href="#product">Sản phẩm</a>
-        <a href="#contact">Liên hệ</a>
+        <a href="index.html">Trang chủ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="huong-dan-choi.html">Hướng dẫn chơi</a>
+        <a href="san-pham.html">Sản phẩm</a>
+        <a href="lien-he.html">Liên hệ</a>
       </div>
 
       <div class="footer-contact">
@@ -1088,35 +360,7 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="modal-overlay" id="lightboxModal" hidden aria-modal="true" role="dialog" aria-label="Xem ảnh phóng to">
-    <button type="button" class="modal-close" id="lightboxClose" aria-label="Đóng">✕</button>
-    <div class="lightbox-content">
-      <img src="" alt="" id="lightboxImg" />
-      <p id="lightboxCaption"></p>
-    </div>
-  </div>
-
-  <!-- Order Confirmation Modal -->
-  <div class="modal-overlay" id="orderModal" hidden aria-modal="true" role="dialog" aria-label="Xác nhận đơn hàng">
-    <div class="order-receipt">
-      <button type="button" class="receipt-close" id="orderModalClose" aria-label="Đóng">✕</button>
-      <div class="receipt-check">✓</div>
-      <h3>Đã tiếp nhận đơn đặt hàng!</h3>
-      <p class="receipt-sub">Cảm ơn bạn đã ủng hộ dự án văn hóa <strong>Chợ Nổi</strong>. Gửi nhanh đơn hàng bên dưới cho tác giả <strong>Nguyễn Hải Nam</strong> để xác nhận giao hàng sớm nhất:</p>
-      <div class="receipt-box" id="receiptDetails"></div>
-      <div class="receipt-actions">
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-zalo" id="sendOrderZalo">Mở Zalo (0931613788)</a>
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa" id="sendOrderWa">Gửi đơn qua WhatsApp</a>
-        <a href="#" class="btn btn-teal" id="sendOrderMail">Gửi qua Email</a>
-      </div>
-      <button type="button" class="btn-text-copy" id="copyOrderBtn">📋 Sao chép nội dung đơn hàng</button>
-    </div>
-  </div>
-
-  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
   <script src="script.js"></script>
 </body>
 </html>
